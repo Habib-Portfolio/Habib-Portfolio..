@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habibul Hasan - Mechanical Engineer | PRAN-RFL Group</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #1a1a2e;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1a1a2e;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #667eea;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 140px 0 100px;
+            text-align: center;
+            background: white;
+            border-radius: 0 0 50px 50px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero .title {
+            font-size: 1.3rem;
+            color: #555;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero .company-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .hero .location {
+            color: #777;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin: 0 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #667eea;
+            color: #667eea;
+        }
+
+        .btn-outline:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 2px;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 1.8rem;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-card i {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .skill-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Achievements Grid */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .achievement-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .achievement-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .achievement-card i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .achievement-card h3 {
+            margin-bottom: 1rem;
+            color: #1a1a2e;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-top: 1rem;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        /* Experience Timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.3s;
+        }
+
+        .timeline-item:hover {
+            transform: translateX(10px);
+        }
+
+        .timeline-item h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .timeline-item .company {
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .timeline-item .period {
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 3px 12px;
+            border-radius: 20px;
+        }
+
+        .timeline-item ul {
+            margin-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .timeline-item li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-left: 4px solid #667eea;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .project-card i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .project-card h3 {
+            margin-bottom: 1rem;
+            color: #1a1a2e;
+        }
+
+        /* Education Section */
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .education-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .education-card i {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .education-card h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .cgpa {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 12px 25px;
+            background: #f5f7fa;
+            border-radius: 30px;
+            text-decoration: none;
+            color: #1a1a2e;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .contact-links a:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .contact-links a i {
+            font-size: 1.2rem;
+        }
+
+        /* Reference Section */
+        .reference-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .reference-card i {
+            font-size: 3rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                display: block;
+                margin: 10px auto;
+                width: 80%;
+            }
+            
+            .profile-img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Habibul Hasan</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <img src="cv picture.jpg" alt="Habibul Hasan" class="profile-img" onerror="this.src='https://via.placeholder.com/180x180?text=Habib'">
+                <h1>Habibul Hasan</h1>
+                <div class="company-tag">
+                    <i class="fas fa-building"></i> Sub Assistant Manager @ PRAN-RFL Group
+                </div>
+                <div class="title">Mechanical Engineer | Six Sigma Certified | Process Optimization Expert</div>
+                <div class="location"><i class="fas fa-map-marker-alt"></i> Kalai, Joypurhat, Bangladesh</div>
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#experience" class="btn btn-outline">View Experience</a>
+            </div>
+        </section>
+
+        <!-- Career Objective -->
+        <section style="background: white; padding: 60px 0;">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <i class="fas fa-quote-left" style="font-size: 2rem; color: #667eea; opacity: 0.5;"></i>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">As a Mechanical Engineer with hands-on technical experience, I aim to apply my strong problem-solving skills and analytical thinking to complex challenges. I excel at breaking down complex systems, improving processes, and working with data. I am eager to contribute my structured engineering approach to a new domain and drive impactful results.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" style="background: #f8f9fa;">
+            <div class="container">
+                <h2 class="section-title">Technical & Professional Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fas fa-cogs"></i>
+                        <h3>AutoCAD</h3>
+                        <p>2D & 3D Design</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-cube"></i>
+                        <h3>SolidWorks</h3>
+                        <p>3D Modeling</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Process Optimization</h3>
+                        <p>OEE Improvement</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-microchip"></i>
+                        <h3>Automation</h3>
+                        <p>Smart Manufacturing</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-chart-pie"></i>
+                        <h3>MS Excel & ERP</h3>
+                        <p>Data Analysis</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <h3>TPM & Six Sigma</h3>
+                        <p>Quality Management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>Sub Assistant Manager</h3>
+                        <div class="company">Sauce & Ketchup Section - PRAN-RFL Group</div>
+                        <div class="period">May 2025 - Present</div>
+                        <ul>
+                            <li>Maintain and troubleshoot production machinery to ensure operational efficiency</li>
+                            <li>Conduct preventive maintenance to minimize equipment downtime and maximize productivity</li>
+                            <li>Ensure strict compliance with safety protocols and quality standards (ISO/GMP)</li>
+                            <li>Collaborate with cross-functional teams as an Assistant Project Manager to drive improvements</li>
+                            <li>Enhanced OEE by 7% using smart manufacturing software to optimize machine speed and reduce Non-Productive Time (NPT)</li>
+                            <li>Direct automation projects that improved efficiency</li>
+                            <li>Manage spare parts sourcing and inventory, ensuring continuous production via local and imported suppliers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" style="background: #f8f9fa;">
+            <div class="container">
+                <h2 class="section-title">Key Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <i class="fas fa-industry"></i>
+                        <h3>New Production Line Setup</h3>
+                        <p>Collaborated with a Chinese team to successfully establish a new production line for Sauce and Ketchup, ensuring seamless implementation and technology transfer.</p>
+                    </div>
+                    <div class="project-card">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3>Sachet Line Project</h3>
+                        <p>Led the sachet line project as an Assistant Project Manager, overseeing planning, execution, and timely delivery of all project milestones.</p>
+                    </div>
+                    <div class="project-card">
+                        <i class="fas fa-flask"></i>
+                        <h3>Mayonnaise Production Line</h3>
+                        <p>Managed the mayonnaise production line project, coordinating cross-functional teams to achieve project objectives and quality targets.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements">
+            <div class="container">
+                <h2 class="section-title">Achievements & Certifications</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <i class="fas fa-certificate"></i>
+                        <h3>Six Sigma Level-01</h3>
+                        <p>Certified Six Sigma professional with expertise in process improvement and quality management.</p>
+                        <div class="badge"><i class="fas fa-trophy"></i> Certified</div>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-medal"></i>
+                        <h3>Kaizen Award</h3>
+                        <p>Recognized for continuous improvement initiatives that enhanced production efficiency.</p>
+                        <div class="badge"><i class="fas fa-award"></i> Winner</div>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-star"></i>
+                        <h3>Six Sigma Award</h3>
+                        <p>Awarded for excellence in implementing Six Sigma methodologies.</p>
+                        <div class="badge"><i class="fas fa-trophy"></i> Excellence Award</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section style="background: #f8f9fa;">
+            <div class="container">
+                <h2 class="section-title">Educational Background</h2>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>B.Sc. in Mechanical Engineering</h3>
+                        <p>Chittagong University of Engineering and Technology (CUET)</p>
+                        <p>February 2019 - June 2024</p>
+                        <div class="cgpa">CGPA: 3.33/4.00</div>
+                    </div>
+                    <div class="education-card">
+                        <i class="fas fa-school"></i>
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <p>Carmichael College, Rangpur</p>
+                        <p>2018</p>
+                    </div>
+                    <div class="education-card">
+                        <i class="fas fa-book"></i>
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <p>Amena-Baki Residential Model School and College, Dinajpur</p>
+                        <p>2015</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reference Section -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">Professional Reference</h2>
+                <div class="reference-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Md. Abdul Mottalib</h3>
+                    <p>Production Manager</p>
+                    <p>Sauce-Ketchup and Chutney Line</p>
+                    <p>Pran Agro Limited, Natore</p>
+                    <p><i class="fas fa-phone"></i> +8801776463302</p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:palprod229@pal.prangroup.com">palprod229@pal.prangroup.com</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="background: #f8f9fa;">
+            <div class="container">
+                <div class="contact-section">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p style="margin-bottom: 1rem;">I'm always open to new opportunities and professional collaborations.</p>
+                    <div class="contact-links">
+                        <a href="tel:+8801307032917">
+                            <i class="fas fa-phone"></i>
+                            +8801307032917
+                        </a>
+                        <a href="mailto:haabiib777@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                            haabiib777@gmail.com
+                        </a>
+                        <a href="https://www.linkedin.com/in/eng-habibul/" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                            LinkedIn Profile
+                        </a>
+                        <a href="#">
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Habibul Hasan - Mechanical Engineer | PRAN-RFL Group</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Crafted with <i class="fas fa-heart" style="color: #ff6b6b;"></i> for professional excellence</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Add active class to nav links on scroll
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.style.color = '#667eea';
+                } else {
+                    link.style.color = '#1a1a2e';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
